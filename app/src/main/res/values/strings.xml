@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginProject</string>
+    <string name="login">LOGIN</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="welcome">Selamat datang, %1$s</string>
+    <string name="logout">Logout</string>
+    <string name="login_success">Login Berhasil</string>
+    <string name="login_failed">Username / Password salah</string>
+</resources>
